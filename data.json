@@ -1,0 +1,156 @@
+{
+  "shop": {
+    "name": "Fresh Sabzi Mandi",
+    "area": "Free delivery in your area",
+    "whatsapp": "919999999999",
+    "phoneShow": "+91 99999 99999",
+    "freeAbove": 300,
+    "notice": ""
+  },
+  "items": [
+    {
+      "id": 1,
+      "n": "Tomato",
+      "e": "🍅",
+      "p": 40,
+      "a": true,
+      "u": "kg",
+      "c": "Daily"
+    },
+    {
+      "id": 2,
+      "n": "Onion",
+      "e": "🧅",
+      "p": 35,
+      "a": true,
+      "u": "kg",
+      "c": "Daily"
+    },
+    {
+      "id": 3,
+      "n": "Potato",
+      "e": "🥔",
+      "p": 30,
+      "a": true,
+      "u": "kg",
+      "c": "Daily"
+    },
+    {
+      "id": 4,
+      "n": "Green chilli",
+      "e": "🌶️",
+      "p": 80,
+      "a": true,
+      "u": "kg",
+      "c": "Daily"
+    },
+    {
+      "id": 5,
+      "n": "Garlic",
+      "e": "🧄",
+      "p": 180,
+      "a": true,
+      "u": "kg",
+      "c": "Daily"
+    },
+    {
+      "id": 6,
+      "n": "Lemon",
+      "e": "🍋",
+      "p": 10,
+      "a": true,
+      "u": "pc",
+      "c": "Daily"
+    },
+    {
+      "id": 7,
+      "n": "Spinach (palak)",
+      "e": "🥬",
+      "p": 20,
+      "a": true,
+      "u": "bunch",
+      "c": "Leafy"
+    },
+    {
+      "id": 8,
+      "n": "Coriander",
+      "e": "🌿",
+      "p": 10,
+      "a": true,
+      "u": "bunch",
+      "c": "Leafy"
+    },
+    {
+      "id": 9,
+      "n": "Fenugreek (methi)",
+      "e": "🌱",
+      "p": 20,
+      "a": true,
+      "u": "bunch",
+      "c": "Leafy"
+    },
+    {
+      "id": 10,
+      "n": "Cabbage",
+      "e": "🥬",
+      "p": 30,
+      "a": true,
+      "u": "kg",
+      "c": "Leafy"
+    },
+    {
+      "id": 11,
+      "n": "Carrot",
+      "e": "🥕",
+      "p": 50,
+      "a": true,
+      "u": "kg",
+      "c": "Seasonal"
+    },
+    {
+      "id": 12,
+      "n": "Cauliflower",
+      "e": "🥦",
+      "p": 45,
+      "a": true,
+      "u": "kg",
+      "c": "Seasonal"
+    },
+    {
+      "id": 13,
+      "n": "Green peas",
+      "e": "🫛",
+      "p": 90,
+      "a": true,
+      "u": "kg",
+      "c": "Seasonal"
+    },
+    {
+      "id": 14,
+      "n": "Brinjal",
+      "e": "🍆",
+      "p": 50,
+      "a": true,
+      "u": "kg",
+      "c": "Seasonal"
+    },
+    {
+      "id": 15,
+      "n": "Capsicum",
+      "e": "🫑",
+      "p": 70,
+      "a": true,
+      "u": "kg",
+      "c": "Seasonal"
+    },
+    {
+      "id": 16,
+      "n": "Cucumber",
+      "e": "🥒",
+      "p": 40,
+      "a": true,
+      "u": "kg",
+      "c": "Seasonal"
+    }
+  ]
+}
